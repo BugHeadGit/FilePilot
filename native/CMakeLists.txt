@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.25)
+project(filepilot_engine LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded")
+add_executable(filepilot-engine engine.cpp)
+target_compile_options(filepilot-engine PRIVATE /W4 /utf-8)
+target_compile_definitions(filepilot-engine PRIVATE UNICODE _UNICODE NOMINMAX)
